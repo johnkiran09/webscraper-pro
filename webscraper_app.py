@@ -925,4 +925,5 @@ if __name__ == "__main__":
     print("  WebScraper Pro — by Patnana Janaki Ramudu")
     print("  Open: http://localhost:5000")
     print("="*50 + "\n")
-    app.run(debug=True, port=5000)
+    import os
+    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5000)))
